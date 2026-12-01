@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/nawaz860/Daily-Leetcode/tree/master/0090-subsets-ii) |
 | [0120-triangle](https://github.com/nawaz860/Daily-Leetcode/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/nawaz860/Daily-Leetcode/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/nawaz860/Daily-Leetcode/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/nawaz860/Daily-Leetcode/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/nawaz860/Daily-Leetcode/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/nawaz860/Daily-Leetcode/tree/master/0238-product-of-array-except-self) |
@@ -357,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0064-minimum-path-sum](https://github.com/nawaz860/Daily-Leetcode/tree/master/0064-minimum-path-sum) |
+| [0200-number-of-islands](https://github.com/nawaz860/Daily-Leetcode/tree/master/0200-number-of-islands) |
 | [0931-minimum-falling-path-sum](https://github.com/nawaz860/Daily-Leetcode/tree/master/0931-minimum-falling-path-sum) |
 | [0980-unique-paths-iii](https://github.com/nawaz860/Daily-Leetcode/tree/master/0980-unique-paths-iii) |
 ## Hamiltonian Path
@@ -415,14 +417,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/nawaz860/Daily-Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/nawaz860/Daily-Leetcode/tree/master/0547-number-of-provinces) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/nawaz860/Daily-Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/nawaz860/Daily-Leetcode/tree/master/0547-number-of-provinces) |
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/nawaz860/Daily-Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/nawaz860/Daily-Leetcode/tree/master/0547-number-of-provinces) |
 ## Graph Theory
 |  |
