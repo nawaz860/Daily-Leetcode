@@ -1,21 +1,19 @@
 class Solution {
 
     void dfs(int i, int j, int m, int n, char[][] grid, boolean[][] vis){
-
-        if(i>=m || j>=n || i<0 || j<0 || grid[i][j]=='0' || vis[i][j])
+        if(i<0 || j<0 || i>=m || j>=n || grid[i][j]=='0' || vis[i][j])
         return;
 
         vis[i][j]=true;
 
         dfs(i+1,j,m,n,grid,vis);
         dfs(i-1,j,m,n,grid,vis);
-        dfs(i,j-1,m,n,grid,vis);
         dfs(i,j+1,m,n,grid,vis);
-
+        dfs(i,j-1,m,n,grid,vis);
 
     }
     public int numIslands(char[][] grid) {
-
+        
         int m=grid.length;
         int n=grid[0].length;
 
@@ -31,6 +29,7 @@ class Solution {
                 }
             }
         }
+
         return isLand;
     }
 }
