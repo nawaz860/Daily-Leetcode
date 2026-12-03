@@ -439,4 +439,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/nawaz860/Daily-Leetcode/tree/master/0547-number-of-provinces) |
+## Tree
+|  |
+| ------- |
+| [2236-root-equals-sum-of-children](https://github.com/nawaz860/Daily-Leetcode/tree/master/2236-root-equals-sum-of-children) |
+## Binary Tree
+|  |
+| ------- |
+| [2236-root-equals-sum-of-children](https://github.com/nawaz860/Daily-Leetcode/tree/master/2236-root-equals-sum-of-children) |
 <!---LeetCode Topics End-->
