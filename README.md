@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/nawaz860/Daily-Leetcode/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2239-find-closest-number-to-zero](https://github.com/nawaz860/Daily-Leetcode/tree/master/2239-find-closest-number-to-zero) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/nawaz860/Daily-Leetcode/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2319-check-if-matrix-is-x-matrix](https://github.com/nawaz860/Daily-Leetcode/tree/master/2319-check-if-matrix-is-x-matrix) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/nawaz860/Daily-Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2788-split-strings-by-separator](https://github.com/nawaz860/Daily-Leetcode/tree/master/2788-split-strings-by-separator) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/nawaz860/Daily-Leetcode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
@@ -377,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0766-toeplitz-matrix](https://github.com/nawaz860/Daily-Leetcode/tree/master/0766-toeplitz-matrix) |
 | [0931-minimum-falling-path-sum](https://github.com/nawaz860/Daily-Leetcode/tree/master/0931-minimum-falling-path-sum) |
 | [0980-unique-paths-iii](https://github.com/nawaz860/Daily-Leetcode/tree/master/0980-unique-paths-iii) |
+| [2319-check-if-matrix-is-x-matrix](https://github.com/nawaz860/Daily-Leetcode/tree/master/2319-check-if-matrix-is-x-matrix) |
 ## Hamiltonian Path
 |  |
 | ------- |
