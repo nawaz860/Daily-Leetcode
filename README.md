@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/nawaz860/Daily-Leetcode/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/nawaz860/Daily-Leetcode/tree/master/0014-longest-common-prefix) |
 | [0016-3sum-closest](https://github.com/nawaz860/Daily-Leetcode/tree/master/0016-3sum-closest) |
 | [0039-combination-sum](https://github.com/nawaz860/Daily-Leetcode/tree/master/0039-combination-sum) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/nawaz860/Daily-Leetcode/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/nawaz860/Daily-Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0041-first-missing-positive](https://github.com/nawaz860/Daily-Leetcode/tree/master/0041-first-missing-positive) |
 | [0229-majority-element-ii](https://github.com/nawaz860/Daily-Leetcode/tree/master/0229-majority-element-ii) |
