@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3895-count-digit-appearances](https://github.com/nawaz860/Daily-Leetcode/tree/master/3895-count-digit-appearances) |
 | [3904-smallest-stable-index-ii](https://github.com/nawaz860/Daily-Leetcode/tree/master/3904-smallest-stable-index-ii) |
 | [3909-compare-sums-of-bitonic-parts](https://github.com/nawaz860/Daily-Leetcode/tree/master/3909-compare-sums-of-bitonic-parts) |
+| [4034-minimum-bishop-moves-to-reach-target](https://github.com/nawaz860/Daily-Leetcode/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 ## Backtracking
 |  |
 | ------- |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/nawaz860/Daily-Leetcode/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/nawaz860/Daily-Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3895-count-digit-appearances](https://github.com/nawaz860/Daily-Leetcode/tree/master/3895-count-digit-appearances) |
+| [4034-minimum-bishop-moves-to-reach-target](https://github.com/nawaz860/Daily-Leetcode/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 ## Dynamic Programming
 |  |
 | ------- |
