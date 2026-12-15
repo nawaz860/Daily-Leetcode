@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3895-count-digit-appearances](https://github.com/nawaz860/Daily-Leetcode/tree/master/3895-count-digit-appearances) |
 | [3904-smallest-stable-index-ii](https://github.com/nawaz860/Daily-Leetcode/tree/master/3904-smallest-stable-index-ii) |
 | [3909-compare-sums-of-bitonic-parts](https://github.com/nawaz860/Daily-Leetcode/tree/master/3909-compare-sums-of-bitonic-parts) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/nawaz860/Daily-Leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/nawaz860/Daily-Leetcode/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 ## Backtracking
 |  |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/nawaz860/Daily-Leetcode/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/nawaz860/Daily-Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3895-count-digit-appearances](https://github.com/nawaz860/Daily-Leetcode/tree/master/3895-count-digit-appearances) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/nawaz860/Daily-Leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/nawaz860/Daily-Leetcode/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 ## Dynamic Programming
 |  |
@@ -406,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/nawaz860/Daily-Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/nawaz860/Daily-Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/nawaz860/Daily-Leetcode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/nawaz860/Daily-Leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -426,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/nawaz860/Daily-Leetcode/tree/master/1492-the-kth-factor-of-n) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/nawaz860/Daily-Leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Prime Factorization
 |  |
 | ------- |
