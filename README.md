@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/nawaz860/Daily-Leetcode/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/nawaz860/Daily-Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3895-count-digit-appearances](https://github.com/nawaz860/Daily-Leetcode/tree/master/3895-count-digit-appearances) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/nawaz860/Daily-Leetcode/tree/master/4000-largest-integer-with-given-digit-sum) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/nawaz860/Daily-Leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/nawaz860/Daily-Leetcode/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 ## Dynamic Programming
@@ -295,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/nawaz860/Daily-Leetcode/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/nawaz860/Daily-Leetcode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/nawaz860/Daily-Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/nawaz860/Daily-Leetcode/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Prefix Sum
 |  |
 | ------- |
