@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3895-count-digit-appearances](https://github.com/nawaz860/Daily-Leetcode/tree/master/3895-count-digit-appearances) |
 | [3904-smallest-stable-index-ii](https://github.com/nawaz860/Daily-Leetcode/tree/master/3904-smallest-stable-index-ii) |
 | [3909-compare-sums-of-bitonic-parts](https://github.com/nawaz860/Daily-Leetcode/tree/master/3909-compare-sums-of-bitonic-parts) |
+| [3978-unique-middle-element](https://github.com/nawaz860/Daily-Leetcode/tree/master/3978-unique-middle-element) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/nawaz860/Daily-Leetcode/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/nawaz860/Daily-Leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/nawaz860/Daily-Leetcode/tree/master/4034-minimum-bishop-moves-to-reach-target) |
@@ -359,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/nawaz860/Daily-Leetcode/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2351-first-letter-to-appear-twice](https://github.com/nawaz860/Daily-Leetcode/tree/master/2351-first-letter-to-appear-twice) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/nawaz860/Daily-Leetcode/tree/master/3186-maximum-total-damage-with-spell-casting) |
+| [3978-unique-middle-element](https://github.com/nawaz860/Daily-Leetcode/tree/master/3978-unique-middle-element) |
 ## Stack
 |  |
 | ------- |
